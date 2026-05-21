@@ -1,0 +1,7 @@
+id = "gruvfjord"
+name = "Gruvfjord"
+version = "0.1.0"
+schema_version = 1
+authors = ["Gruvfjord"]
+description = "Nordic Gruvbox inspired theme — dark, warm, and easy on the eyes"
+repository = "https://github.com/SUDOER1337/Gruvfjord-vscode-theme"
